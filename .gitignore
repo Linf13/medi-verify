@@ -1,0 +1,13 @@
+# Virtual environment - no need to upload 300MB of libraries
+venv/
+
+# Your secret API key - NEVER upload this
+.env
+
+# Python auto-generated files - not needed
+__pycache__/
+*.pyc
+*.pyo
+
+# Mac system file - not needed
+.DS_Store
